@@ -1,0 +1,12 @@
+{
+  "task_name": "ai-task-zack-d-short-render",
+  "summary_uz": "Zack D Films uslobi 9:16 3D qisqa videoni avtomatik render qilib output/ papkasiga joylash",
+  "user_goal": "Foydalanuvchi input/zack-d-films-style.zip arxivini yuklagan. Mavzu: \"Nim uchun ko'znalar biz yopiladi?\" (Zack D Films uslubida viral 3D izloshlov shorts). Vazifa: Node.js, npm, Chromium, FFmpeg va Python kutubxonalarini to'liq o'rnatish; arxivni work/project ga ajratish; o'zing tanlagan ssenariy yozish (20-30 soniya, 75-110 so'z); offline TTS orqali ovoz fayli generatsiya qilish; story.json va film.js ni tayyorlash; check.mjs orqali barcha gates/pencheck tekshiruvlardan o'tkazish va xatoliklarni tuzatish; 1080x1920, 30 fps, H.264/AAC, 9:16 MP4 render qilish; yakuniy faylni output/output.mp4 ga joylash va ffprobe bilan integritani tekshirish.",
+  "agreed_plan": "1) input/zack-d-films-style.zip ni work/project ga unzip qilish. 2) Ubuntu muhitida Node.js, npm, chromium-browser, ffmpeg, python3-pip o'rnatish. 3) work/project/kit ichida npm install bajarish. 4) Offline TTS (espeak-ng / pyttsx3) orqali ssenariy uchun ovoz fayli yaratish (voice.py orqali). 5) Tanlangan mavzu uchun story.json yozish (Zack D Films uslubida, qiziqarli hayotiy-fan mavzu). 6) film.js / render.mjs orqali 3D sahna, bir harakatli kamera, sozlash va captionlar bilan render jarayonini ishga tushirish; kerak bo'lsa framelarni 4 CPU yonlar parallelliya jarayonida ishlatish. 7) check.mjs orqali barcha gates tekshiruvlarini o'tkazish, chiqgan xatoliklarni o'zim tuzatish. 8) Yakuniy MP4 ni output/output.mp4 papkasiga joylash. 9) ffprobe bilan video/Header tekshiruvini o'tkazish. 10) finish() chaqirish.",
+  "ai_provider": "openai",
+  "ai_base_url": "https://openrouter.ai/api/v1",
+  "model_name": "nvidia/nemotron-3.5-super-vl:free",
+  "max_iterations": 35,
+  "expected_inputs": [],
+  "chunked_files": []
+}
